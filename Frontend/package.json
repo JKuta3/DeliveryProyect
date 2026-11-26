@@ -1,0 +1,21 @@
+{
+  "name": "fastmile-frontend",
+  "version": "1.0.0",
+  "description": "Frontend de FastMile Analytics",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve -p 5500",
+    "start": "serve -p 5500",
+    "serve": "serve -p 5500"
+  },
+  "keywords": [
+    "delivery",
+    "fastmile",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
