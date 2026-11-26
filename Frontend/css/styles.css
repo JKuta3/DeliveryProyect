@@ -667,10 +667,19 @@ body {
     padding: 24px 16px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     overflow-y: auto;
     z-index: 50;
     box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+    position: sticky;
+    top: var(--header-height);
+    height: calc(100vh - var(--header-height));
+    align-self: flex-start;
+}
+
+.sidebar-top-section {
+    display: flex;
+    flex-direction: column;
     flex-shrink: 0;
 }
 
@@ -757,8 +766,10 @@ body {
 }
 
 .sidebar-footer {
+    margin-top: auto;
     padding-top: 16px;
     border-top: 1px solid var(--border-color);
+    flex-shrink: 0;
 }
 
 .system-summary-card {
@@ -1672,7 +1683,10 @@ body {
 
 @media (min-width: 769px) {
     .app-sidebar {
-        position: static !important;
+        position: sticky !important;
+        top: var(--header-height) !important;
+        height: calc(100vh - var(--header-height)) !important;
+        align-self: flex-start !important;
         transform: none !important;
         display: flex !important;
         visibility: visible !important;
