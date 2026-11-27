@@ -202,15 +202,26 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 68px;
-    height: 68px;
-    background: linear-gradient(135deg, var(--yellow-bright), var(--yellow-gold));
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, #0d2249 0%, #1d4ed8 100%);
+    border: 2px solid var(--yellow-bright);
     border-radius: 20px;
-    box-shadow: 0 10px 20px -3px rgba(245, 158, 11, 0.35);
+    box-shadow: 0 10px 25px -4px rgba(13, 34, 73, 0.4);
     margin-bottom: 14px;
+    padding: 8px;
+    transition: transform 0.3s ease;
+}
+.brand-icon-box:hover {
+    transform: translateY(-2px) scale(1.03);
 }
 
-.brand-emoji { font-size: 2.1rem; }
+.brand-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.3));
+}
 
 .login-brand h1 {
     font-size: 1.85rem;
@@ -519,15 +530,28 @@ body {
 }
 
 .logo-badge {
-    width: 42px;
-    height: 42px;
-    background: linear-gradient(135deg, var(--yellow-bright), var(--yellow-gold));
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, #0d2249 0%, #1d4ed8 100%);
+    border: 1.5px solid var(--yellow-bright);
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.4rem;
-    box-shadow: 0 4px 10px rgba(245, 158, 11, 0.35);
+    box-shadow: 0 4px 10px rgba(13, 34, 73, 0.3);
+    padding: 4px;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+.logo-badge:hover {
+    transform: scale(1.05);
+}
+
+.header-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
 }
 
 .logo-text {
